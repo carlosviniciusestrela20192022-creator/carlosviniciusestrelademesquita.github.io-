@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.0.0",
+  "lesson_id": "ppi-aula08",
+  "activity_id": "aula08-local-draft",
+  "track_id": "permanencia",
+  "question_id": null,
+  "answer_kind": "lesson_draft",
+  "draft_status": "self_reviewed",
+  "xp_formativo": 100,
+  "criteria_version": "1.0.0",
+  "answer_key_version": "1.0.0",
+  "created_at": "2026-12-12T13:02:58.372Z",
+  "updated_at": "2026-12-12T13:33:35.241Z",
+  "training": {
+    "domain": "presentation_training",
+    "xp_formativo": 100,
+    "max_xp": 100,
+    "missions": [
+      {
+        "mission_id": "m1",
+        "completed": true,
+        "correct": 4,
+        "total": 4,
+        "xp_formativo": 10
+      },
+      {
+        "mission_id": "m2",
+        "completed": true,
+        "correct": 2,
+        "total": 2,
+        "xp_formativo": 15
+      },
+      {
+        "mission_id": "m3",
+        "completed": true,
+        "correct": 4,
+        "total": 4,
+        "xp_formativo": 20
+      },
+      {
+        "mission_id": "m4",
+        "completed": true,
+        "correct": 2,
+        "total": 2,
+        "xp_formativo": 15
+      },
+      {
+        "mission_id": "m5",
+        "completed": true,
+        "correct": 3,
+        "total": 3,
+        "xp_formativo": 20
+      },
+      {
+        "mission_id": "m6",
+        "completed": true,
+        "correct": 2,
+        "total": 2,
+        "xp_formativo": 20
+      }
+    ],
+    "answers": [
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m1",
+        "track_id": "permanencia",
+        "question_id": "a08.m1.q1.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "b",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m1",
+        "track_id": "permanencia",
+        "question_id": "a08.m1.q2.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "a",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m1",
+        "track_id": "permanencia",
+        "question_id": "a08.m1.q3.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "c",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m1",
+        "track_id": "permanencia",
+        "question_id": "a08.m1.q4.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "d",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m2",
+        "track_id": "permanencia",
+        "question_id": "a08.m2.q1.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "c",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m2",
+        "track_id": "permanencia",
+        "question_id": "a08.m2.q2.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "a",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m3",
+        "track_id": "permanencia",
+        "question_id": "a08.m3.q1.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "a",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m3",
+        "track_id": "permanencia",
+        "question_id": "a08.m3.q2.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "b",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m3",
+        "track_id": "permanencia",
+        "question_id": "a08.m3.q3.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "c",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m3",
+        "track_id": "permanencia",
+        "question_id": "a08.m3.q4.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "d",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m4",
+        "track_id": "permanencia",
+        "question_id": "a08.m4.q1.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "b",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m4",
+        "track_id": "permanencia",
+        "question_id": "a08.m4.q2.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "c",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m5",
+        "track_id": "permanencia",
+        "question_id": "a08.m5.q1.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "a",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m5",
+        "track_id": "permanencia",
+        "question_id": "a08.m5.q2.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "b",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m5",
+        "track_id": "permanencia",
+        "question_id": "a08.m5.q3.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "c",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m6",
+        "track_id": "permanencia",
+        "question_id": "a08.m6.q1.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "b",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      },
+      {
+        "schema_version": "1.0.0",
+        "lesson_id": "ppi-aula08",
+        "activity_id": "m6",
+        "track_id": "permanencia",
+        "question_id": "a08.m6.q2.v1",
+        "answer_kind": "single_choice",
+        "selected_option": "a",
+        "correct": true,
+        "criteria_version": "1.0.0",
+        "answer_key_version": "1.0.0"
+      }
+    ]
+  },
+  "catalog": {
+    "activity_id": "catalogo-minimo",
+    "requirements": [
+      {
+        "requirement_id": "a08.rf.v1",
+        "type": "RF",
+        "text": "Permitir consultar e filtrar os registros da tabela fictícia de pedidos de apoio por período (P1, P2 ou P3), exibindo linha, período, categoria fictícia, quantidade e estado de revisão sem alterar nem apagar os dados originais da tabela.",
+        "source_ref": "Tabela fictícia de Permanência (L01 a L06): seis linhas agregadas inventadas sobre pedidos de apoio (Transporte, Material e Apoio pedagógico) nos períodos P1, P2 e P3, sem dados reais de estudantes.",
+        "source_status": "evidence",
+        "acceptance_criterion": "Dado que a tabela fictícia contém seis registros agregados (L01 a L06) distribuídos pelos períodos P1, P2 e P3, quando a consulta filtrar pelo período P1, então o sistema apresenta apenas os registros L01, L02 e L03 com seus campos originais intactos e sem exibir dados de estudantes reais.",
+        "priority": "should"
+      },
+      {
+        "requirement_id": "a08.rnf.v1",
+        "type": "RNF",
+        "text": "Garantir a integridade e a confidencialidade dos dados durante a consulta por período, impedindo que o filtro altere, apague ou misture registros originais e assegurando que nenhuma informação de estudantes reais seja exibida ou exposta",
+        "source_ref": "fictícia de Permanência (L01 a L06): seis linhas agregadas inventadas sobre pedidos de apoio (Transporte, Material e Apoio pedagógico) nos períodos P1, P2 e P3, sem dados reais de estudantes",
+        "source_status": "pending_hypothesis",
+        "acceptance_criterion": "Dado que a tabela fictícia possui seis registros originais (L01 a L06) sem dados individuais de estudantes, quando a equipe realizar uma consulta ou filtro por período, então todos os registros originais permanecem preservados na base e o resultado exibe apenas os dados agregados correspondentes sem perda nem mistura de valores",
+        "priority": "must"
+      },
+      {
+        "requirement_id": "a08.rd.v1",
+        "type": "RD",
+        "text": "Cada registro agregado deve conter obrigatoriamente código de linha (L01 a L06), período (P1, P2 ou P3), categoria fictícia (Transporte, Material ou Apoio pedagógico), quantidade numérica e indicação de revisão (Sim ou Não), sem colunas ou campos com dados pessoais de estudantes",
+        "source_ref": "Tabela fictícia de Permanência (L01 a L06): seis linhas agregadas inventadas sobre pedidos de apoio (Transporte, Material e Apoio pedagógico) nos períodos P1, P2 e P3, sem dados reais de estudantes",
+        "source_status": "pending_hypothesis",
+        "acceptance_criterion": "Dado que a tabela fictícia apresenta registros agregados com linha, período, categoria fictícia, quantidade e estado de revisão, quando o sistema validar ou consultar os registros por período, então cada linha mantém todos esses campos preenchidos de forma consistente e sem dados de identificação individual",
+        "priority": "must"
+      }
+    ],
+    "self_review": {
+      "source": true,
+      "measurable": true,
+      "scope": true,
+      "ethics": true
+    },
+    "exit_ticket": "O sistema deve filtrar os registros pela coluna de período (RF), preservar todos os registros originais e seus campos sem exposição de dados reais (RNF) e manter cada linha com linha, período, categoria fictícia, quantidade e estado de revisão (RD)"
+  },
+  "completeness": {
+    "domain": "catalog_completeness",
+    "filled_fields": 9,
+    "required_fields": 9,
+    "complete": true,
+    "qualitative_quality": "not_assessed"
+  },
+  "teacher_assessment": {
+    "domain": "teacher_qualitative",
+    "status": "pending",
+    "value": null
+  },
+  "official_grade": {
+    "domain": "official_grade",
+    "status": "not_applicable",
+    "value": null
+  },
+  "notice": "XP exclusivamente formativo. Completude não comprova qualidade. Revisão docente pendente; nenhuma nota oficial calculada. Somente dados sintéticos."
+}
